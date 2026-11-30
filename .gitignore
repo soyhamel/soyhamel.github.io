@@ -3,3 +3,16 @@ _site
 .jekyll-metadata
 _drafts
 .DS_Store
+
+.bundle
+vendor/
+
+*.log
+*.tmp
+*.swp
+
+.env
+.env.*
+*.pem
+*.key
+*.secret
