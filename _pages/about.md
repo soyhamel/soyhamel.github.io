@@ -15,7 +15,7 @@ Mi objetivo es seguir desarrollando mis habilidades técnicas, afrontar nuevos d
 
 ---
 
-## reas de interés
+## Áreas de interés
 
 * **Seguridad:** exploración de vulnerabilidades y pruebas de penetración.
 * **Linux:** administración del sistema y uso de herramientas de seguridad.
